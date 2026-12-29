@@ -140,7 +140,7 @@ userdebug_or_eng(`
   typeattribute su hal_wifi_client;
   typeattribute su hal_wifi_hostapd_client;
   typeattribute su hal_wifi_supplicant_client;
-')
 
-# su is also permissive to permit setenforce.
-permissive su;
+  # Allow setenforce only on debug builds.
+  permissive su;
+')
